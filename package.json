@@ -35,7 +35,7 @@
     "@gulp-sourcemaps/map-sources": "^1.0.0",
     "acorn": "^8.19.0",
     "convert-source-map": "^2.0.0",
-    "debug-fabulous": "^2.0.137",
+    "debug-fabulous": "^2.0.138",
     "detect-newline": "^4.0.1",
     "graceful-fs": "^4.2.12",
     "plugin-error": "^2.0.1",
@@ -47,7 +47,7 @@
     "@babel/preset-env": "7.29.7",
     "@sequencemedia/eslint-config-standard": "0.4.8",
     "eslint": "10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7"
   },
   "files": [
