@@ -33,7 +33,7 @@
     "@adobe/css-tools": "^5.0.0",
     "@gulp-sourcemaps/identity-map": "^2.0.1",
     "@gulp-sourcemaps/map-sources": "^1.0.0",
-    "acorn": "^8.19.0",
+    "acorn": "^8.19.2",
     "convert-source-map": "^2.0.0",
     "debug-fabulous": "^2.0.144",
     "detect-newline": "^4.0.1",
@@ -45,8 +45,8 @@
   "devDependencies": {
     "@babel/core": "7.29.7",
     "@babel/preset-env": "7.29.7",
-    "@sequencemedia/eslint-config-standard": "0.4.12",
-    "eslint": "10.16.0",
+    "@sequencemedia/eslint-config-standard": "0.4.14",
+    "eslint": "10.17.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7"
   },
