@@ -1,6 +1,6 @@
 {
   "name": "@sequencemedia/gulp-sourcemaps",
-  "version": "1.0.347",
+  "version": "1.0.348",
   "description": "Sourcemaps for Gulp",
   "keywords": [
     "gulpplugin",
